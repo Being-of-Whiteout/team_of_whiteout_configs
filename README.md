@@ -1,6 +1,6 @@
 ### Scancodes
 
-<img width="918" height="248" alt="image" src="https://github.com/user-attachments/assets/e40b8fc6-487c-4546-a249-afad5391c85b" />
+<img width="918" height="248" alt="image" src="https://github.com/user-attachments/assets/60bcc4f5-48f7-4555-84c1-46240115ec32" />
 
 ---
 
