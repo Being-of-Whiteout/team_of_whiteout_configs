@@ -1,31 +1,30 @@
-#
-# =============================================================================
-#                                    SETTINGS
-# =============================================================================
-#
+//
+// =============================================================================
+//                                    SETTINGS
+// =============================================================================
+//
 
-# MISCELLANEOUS
+// MISCELLANEOUS
     settings --floating_damage_text false
     settings --autoregen true
-`
 
-# KEYPRESSES
+
+// KEYPRESSES
     settings --keypresses on
     settings --keypresses_x 280
     settings --keypresses_y 920
-`
 
-# STRAFE GRAPH
+
+// STRAFE GRAPH
     settings --strafe_graph off
     settings --strafe_graph_x 0
     settings --strafe_graph_y 0
     settings --strafe_graph_share_toolbar on
-`
 
-# CUSTOM IMPACTS
+
+// CUSTOM IMPACTS
     settings --impact_mode 0
     settings --impact_double_brightness on
     settings --impact_stay 1
     settings --impact_trail 0.1
     settings --impact_fade 0.5
-`
